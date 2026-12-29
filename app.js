@@ -1,20 +1,25 @@
 'use strict';
 const KEY='headhunt-workspace-v1';
 const defaultVacancy={id:'pro-uae',title:'Group Public Relations Officer (PRO)',location:'United Arab Emirates',summary:'Corporate government relations and regulatory transactions for a diversified conglomerate, covering multiple legal entities, subsidiaries, branches and formally assigned family transactions. Reports to HR Manager.',titles:'Group PRO, Group Public Relations Officer, Government Relations Officer, Public Relations Officer, Corporate PRO, Senior PRO, Government Liaison Officer, Group Government Relations, مندوب علاقات عامة, مندوب معاملات حكومية',keywords:'MOHRE, ICP, GDRFA, visa, work permit, licensing, establishment card, free zone, Tasheel, Amer, immigration, family visa',scope:'group of companies, conglomerate, holding, subsidiaries, multiple companies, group PRO, group government relations',exclude:'media relations, PR agency, marketing, jobs, hiring',requirements:['Demonstrated UAE PRO experience handling government transactions across multiple legal entities within a group of companies or conglomerate (core requirement)','Management of multiple company trade licences, establishment files and employee transactions across subsidiaries / branches','Practical UAE PRO experience','Government e-systems: MOHRE, ICP, residency departments','Employment visas, work permits, Emirates IDs and renewals','Commercial, professional and industrial licensing / establishment files','Municipalities, free zones and utilities','Attestations, notarization, POA, vehicle / tenancy services','Family / dependent residency, domestic workers and household filings','Expiry register, early alerts, records and status reports','Fluent Arabic and good written / spoken English','Valid UAE driving licence; willingness to travel between emirates','Secondary school certificate minimum (degree preferred)','Accuracy, deadline discipline and strict confidentiality']};
+const researchUpdated='2026-12-29';
 const leads=[
   {
     "name": "Ahmad Yaman Lahmouni",
     "role": "Government relations & group compliance",
     "location": "UAE",
     "url": "https://ae.linkedin.com/in/ahmad-yaman",
-    "note": "Public project descriptions report responsibility for government relations and compliance across several mainland and free-zone entities, including ADGM and DIFC. Describes licensing compliance, labour and immigration transactions with MOHRE, ICP and GDRFA. Confirm employer structure, hands-on corporate licence and establishment file ownership, and availability."
+    "note": "Public project descriptions report responsibility for government relations and compliance across several mainland and free-zone entities, including ADGM and DIFC. Describes licensing compliance, labour and immigration transactions with MOHRE, ICP and GDRFA. Confirm employer structure, hands-on corporate licence and establishment file ownership, and availability.",
+    "evidenceType": "Reports multi-entity experience",
+    "reviewed": "2026-12-29"
   },
   {
     "name": "Zen Alabidin",
     "role": "Government relations / corporate operations",
     "location": "Abu Dhabi, UAE",
     "url": "https://ae.linkedin.com/in/zen-alabidin-352b74228",
-    "note": "Public post reports 5+ years handling government operations and transactions for multiple companies in Abu Dhabi, using MOHRE, ICP, TAMM and DED. Describes monitoring commercial licence and residency renewals. Confirm number of entities, whether they belonged to the same group, direct licensing responsibility and availability."
+    "note": "Public post reports 5+ years handling government operations and transactions for multiple companies in Abu Dhabi, using MOHRE, ICP, TAMM and DED. Describes monitoring commercial licence and residency renewals. Confirm number of entities, whether they belonged to the same group, direct licensing responsibility and availability.",
+    "evidenceType": "Reports multi-entity experience",
+    "reviewed": "2026-12-29"
   },
   {
     "name": "Bassem Mohamed Elshahat",
@@ -22,14 +27,72 @@ const leads=[
     "location": "UAE",
     "url": "https://ae.linkedin.com/in/bassem-mohamed-elshahat-b869402b5",
     "evidenceUrl": "https://ae.linkedin.com/in/glesha-pinto-577ab3231",
-    "note": "Profile identifies a group GRO with 5+ years of UAE experience. A publicly indexed post attributed to him describes managing government relations across multiple UAE entities and working in corporate administration, immigration and labour compliance across several sectors. Mentions MOHRE, ICP, GDRFA, Tasheel and Amer. Confirm direct responsibility for trade licence renewals, establishment files and availability."
+    "note": "Profile identifies a group GRO with 5+ years of UAE experience. A publicly indexed post attributed to him describes managing government relations across multiple UAE entities and working in corporate administration, immigration and labour compliance across several sectors. Mentions MOHRE, ICP, GDRFA, Tasheel and Amer. Confirm direct responsibility for trade licence renewals, establishment files and availability.",
+    "evidenceType": "Reports multi-entity experience",
+    "reviewed": "2026-12-29"
   },
   {
     "name": "Thahseer Pari",
     "role": "HR Generalist / PRO Specialist",
     "location": "Abu Dhabi, UAE",
     "url": "https://ae.linkedin.com/in/thahseer-pari-74095a92",
-    "note": "Public post reports 6+ years managing HR and government relations for more than 450 employees across multiple entities, including MOHRE, ICP, TAMM and DED systems. Previously expressed interest in new opportunities. Corporate licensing and group establishment-file ownership are not explicitly demonstrated; confirm before shortlisting."
+    "note": "Public post reports 6+ years managing HR and government relations for more than 450 employees across multiple entities, including MOHRE, ICP, TAMM and DED systems. Previously expressed interest in new opportunities. Corporate licensing and group establishment-file ownership are not explicitly demonstrated; confirm before shortlisting.",
+    "evidenceType": "Reports multi-entity experience",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "name": "Anas Almurad",
+    "role": "Public Relations Officer",
+    "location": "Dubai, UAE",
+    "url": "https://ae.linkedin.com/in/anas-almurad",
+    "evidenceType": "Reports multi-entity experience",
+    "reviewed": "2026-12-29",
+    "note": "Public profile reports more than 10 years of UAE PRO experience and end-to-end transactions for multiple companies, including licence issuance, renewals, amendments and liquidation, government liaison and immigration. Confirm whether the companies were within one group and which establishment files he personally owned."
+  },
+  {
+    "name": "Loay El-Tantawy",
+    "role": "Government Relations Officer",
+    "location": "Dubai, UAE",
+    "url": "https://ae.linkedin.com/in/loay-el-tantawy-34415093",
+    "evidenceType": "Group background — scope to confirm",
+    "reviewed": "2026-12-29",
+    "note": "Public LinkedIn profile lists Easa Saleh Al Gurg Group and more than 11 years of operational experience. Public professional activity discusses commercial chamber membership renewals. Confirm direct responsibility for subsidiaries, corporate licensing and current availability."
+  },
+  {
+    "name": "Mohamed Abdelazeim",
+    "role": "Government Relations Manager",
+    "location": "Dubai, UAE",
+    "url": "https://ae.linkedin.com/in/mohamed-abdelazeim-773132100",
+    "evidenceType": "Group background — scope to confirm",
+    "reviewed": "2026-12-29",
+    "note": "Public profile lists IRTH Group and describes prior government-relations management, departmental coordination and trade licence issuance and renewal across six emirates. Confirm number of legal entities handled, hands-on responsibilities and suitability for an officer-level vacancy."
+  },
+  {
+    "name": "Sami Ullah",
+    "role": "Senior PRO / government relations",
+    "location": "Dubai, UAE",
+    "url": "https://ae.linkedin.com/in/sami-ullah-3a7448249",
+    "evidenceType": "Group background — scope to confirm",
+    "reviewed": "2026-12-29",
+    "note": "Public profile lists Fore Front Group of Companies and senior PRO/government relations experience. A public post describes experience with trade licensing, establishment cards, company formation and compliance. Confirm whether these were handled across subsidiaries and current availability."
+  },
+  {
+    "name": "Adel Essam",
+    "role": "Government relations / PRO",
+    "location": "Dubai, UAE",
+    "url": "https://ae.linkedin.com/in/adel-essam-5a0114246",
+    "evidenceType": "Group background — scope to confirm",
+    "reviewed": "2026-12-29",
+    "note": "Public profile lists Lootah Group of Companies and more than seven years of UAE government-relations and PRO experience. Specific group-wide corporate licensing and establishment-card responsibilities are not visible in the public excerpt; verify before shortlisting."
+  },
+  {
+    "name": "Majd Alnahhas",
+    "role": "Government relations / PRO specialist",
+    "location": "Dubai, UAE",
+    "url": "https://ae.linkedin.com/in/majd-alnahhas",
+    "evidenceType": "Group background — scope to confirm",
+    "reviewed": "2026-12-29",
+    "note": "Public profile lists Al Basel Group of Companies and more than five years of government-relations experience. Professional posts discuss resolving government-transaction issues. Confirm current employer, subsidiaries handled and personal corporate licensing responsibility."
   }
 ];
 const fresh=()=>({candidates:[]});
@@ -112,7 +175,7 @@ function lab(){const j=v();const strategies=[
 ];const card=([name,description],i,kind)=>'<article class="panel strategy"><div class="row between"><h3>'+E(name)+'</h3>'+(i===0&&kind==='profile'?'<span class="tag">Recommended</span>':'')+'</div><p class="muted">'+E(description)+'</p><div><button class="primary" data-search="'+i+'" data-kind="'+kind+'">Open Google search</button></div></article>';
 app.innerHTML=head('Google X-Ray Search','Discover corporate government-relations professionals with multi-entity UAE experience. Prioritize company licensing, regulatory compliance and establishment documentation over visa-only work.')+'<div class="section"><h2>LinkedIn profile discovery</h2>'+card(strategies[0],0,'profile')+'<div class="grid">'+strategies.slice(1).map((item,i)=>card(item,i+1,'profile')).join('')+'</div></div><div class="section"><h2>Social &amp; community discovery</h2><p class="muted">Explore publicly indexed professional posts and recruitment communities on Reddit.</p><div class="grid">'+socialStrategies.map((item,i)=>card(item,i,'social')).join('')+'</div></div><div class="notice">Review public professional results manually. A public post is not a confirmed candidate. Respect platform rules and privacy; do not identify anonymous users or collect private information.</div>';
 app.querySelectorAll('[data-search]').forEach(b=>b.onclick=()=>{const i=Number(b.dataset.search),social=b.dataset.kind==='social';let q;if(social){q=xrayQuery(j,{titles:'PRO, government relations, government transactions, document clearing, مندوب معاملات حكومية',keywords:'MOHRE, ICP, GDRFA, visa, work permit, licensing, government transactions, الإقامة, التأشيرات',exclude:'PR agency, media relations'}).replace('site:linkedin.com/in/',socialStrategies[i][2])}else q=xrayQuery(j,strategies[i][2]);window.open('https://www.google.com/search?q='+encodeURIComponent(q),'_blank','noopener,noreferrer')})}
-function research(){const j=v();app.innerHTML=head('Preliminary research leads','Public professional profiles with explicitly self-reported multi-company government-relations experience. These are research prospects, not confirmed applicants.')+(j.id!=='pro-uae'?'<div class="panel empty">No research leads seeded for this vacancy. Use Search Lab to discover profiles.</div>':'<div class="notice">Public profile and post excerpts reviewed 29 December 2026. Each lead reports multi-entity government-relations experience; statements are self-reported and not independently verified. Confirm corporate licence and establishment-file responsibility, whether the entities were within one group, availability and other vacancy requirements directly. No outreach has been sent.</div><div class="panel">'+leads.map((l,i)=>'<article class="leaditem"><div class="row between"><div class="person"><div class="avatar">'+E(l.name.split(' ').slice(0,2).map(x=>x[0]).join(''))+'</div><div><h3>'+E(l.name)+'</h3><span class="muted small">'+E(l.role)+' · '+E(l.location)+'</span></div></div><span class="pill">Self-reported multi-entity experience</span></div><p>'+E(l.note)+'</p><div class="row"><a class="source" href="'+E(l.url)+'" target="_blank" rel="noopener noreferrer">View source profile</a>'+(l.evidenceUrl?'<a class="source" href="'+E(l.evidenceUrl)+'" target="_blank" rel="noopener noreferrer">Supporting public post (profile activity)</a>':'')+'<button data-lead="'+i+'" '+(pool().some(p=>norm(p.url)===norm(l.url))?'disabled':'')+'>'+(pool().some(p=>norm(p.url)===norm(l.url))?'Captured':'Capture lead')+'</button></div></article>').join('')+'</div>');app.querySelectorAll('[data-lead]').forEach(b=>b.onclick=()=>{let l=leads[+b.dataset.lead];state.candidates.push({...l,id:uid(),vacancy:j.id,status:'Captured',origin:'Public research lead',added:new Date().toISOString()});save();toast('Lead captured for review');render()})}
+function research(){const j=v();app.innerHTML=head('Preliminary research leads','Public professional profiles sourced for group-level corporate government relations. These are research prospects, not confirmed applicants.')+(j.id!=='pro-uae'?'<div class="panel empty">No research leads seeded for this vacancy. Use Search Lab to discover profiles.</div>':'<div class="notice">Last updated: '+E(researchUpdated)+' · '+leads.length+' public research leads. Evidence labels distinguish reported multi-entity experience from group-company backgrounds where scope is still unverified. Confirm corporate licensing, establishment-file ownership, entity count and availability directly. No outreach has been sent.</div><div class="panel">'+leads.map((l,i)=>'<article class="leaditem"><div class="row between"><div class="person"><div class="avatar">'+E(l.name.split(' ').slice(0,2).map(x=>x[0]).join(''))+'</div><div><h3>'+E(l.name)+'</h3><span class="muted small">'+E(l.role)+' · '+E(l.location)+'</span></div></div><span class="pill">'+E(l.evidenceType||"Scope to confirm")+'</span></div><p>'+E(l.note)+'</p><div class="small muted">Evidence reviewed: '+E(l.reviewed||researchUpdated)+'</div><div class="row"><a class="source" href="'+E(l.url)+'" target="_blank" rel="noopener noreferrer">View source profile</a>'+(l.evidenceUrl?'<a class="source" href="'+E(l.evidenceUrl)+'" target="_blank" rel="noopener noreferrer">Supporting public post (profile activity)</a>':'')+'<button data-lead="'+i+'" '+(pool().some(p=>norm(p.url)===norm(l.url))?'disabled':'')+'>'+(pool().some(p=>norm(p.url)===norm(l.url))?'Captured':'Capture lead')+'</button></div></article>').join('')+'</div>');app.querySelectorAll('[data-lead]').forEach(b=>b.onclick=()=>{let l=leads[+b.dataset.lead];state.candidates.push({...l,id:uid(),vacancy:j.id,status:'Captured',origin:'Public research lead',added:new Date().toISOString()});save();toast('Lead captured for review');render()})}
 function talent(){let p=pool().filter(c=>(filter==='All'||c.status===filter)&&[c.name,c.role,c.location,c.note].join(' ').toLowerCase().includes(find.toLowerCase()));app.innerHTML=head('Talent pool','Capture professional profiles, attach permitted PDF copies, and manage your shortlist.')+'<div class="notice">Profile PDFs are stored only in this browser (up to 15 MB each). Attach only documents you are authorized to retain. Downloads are manual; CSV exports do not contain PDF files.</div><div class="toolbar row"><button class="primary" id="add">Capture profile</button><button id="export">Export shortlist CSV</button><button id="all">Export all CSV</button></div><div class="row toolbar"><input id="find" placeholder="Search captured profiles" value="'+E(find)+'" style="max-width:330px" aria-label="Search profiles"><select id="filter" style="max-width:220px" aria-label="Filter status">'+['All',...statuses].map(s=>'<option '+(s===filter?'selected':'')+'>'+s+'</option>').join('')+'</select></div><div id="capture"></div><div class="panel scroll">'+(p.length?'<table><thead><tr><th>Professional</th><th>Status</th><th>Source</th><th>Profile PDF</th><th>Actions</th></tr></thead><tbody>'+p.map(c=>'<tr><td><strong>'+E(c.name)+'</strong><br><span class="muted">'+E(c.role)+' · '+E(c.location)+'</span></td><td><select data-status="'+E(c.id)+'" aria-label="Status for '+E(c.name)+'">'+statuses.map(s=>'<option '+(s===c.status?'selected':'')+'>'+s+'</option>').join('')+'</select></td><td><a target="_blank" rel="noopener noreferrer" href="'+E(safeURL(c.url))+'">Profile</a><br><span class="small muted">'+E(c.origin)+'</span></td><td><div class="pdf-cell" data-pdf-id="'+E(c.id)+'"><span class="small muted">Loading PDF…</span></div></td><td><div class="row"><button data-edit="'+c.id+'">Edit</button><button class="danger" data-remove="'+c.id+'">Remove</button></div></td></tr>').join('')+'</tbody></table>':'<div class="empty">No profiles match this view. Capture a public research lead or add a profile manually.</div>')+'</div>';document.querySelector('#add').onclick=()=>capture();document.querySelector('#export').onclick=()=>exportCSV(pool().filter(c=>c.status==='Shortlisted'),'shortlist');document.querySelector('#all').onclick=()=>exportCSV(pool(),'talent-pool');document.querySelector('#find').onchange=e=>{find=e.target.value;render()};document.querySelector('#filter').onchange=e=>{filter=e.target.value;render()};app.querySelectorAll('[data-status]').forEach(x=>x.onchange=()=>{state.candidates.find(c=>c.id===x.dataset.status).status=x.value;save();render()});app.querySelectorAll('[data-edit]').forEach(x=>x.onclick=()=>capture(state.candidates.find(c=>c.id===x.dataset.edit)));app.querySelectorAll('[data-pdf-id]').forEach(mountPDF);app.querySelectorAll('[data-remove]').forEach(x=>x.onclick=async()=>{if(!confirm('Remove this professional and any attached PDF from the workspace?'))return;x.disabled=true;const id=x.dataset.remove;try{if(globalThis.indexedDB)await deletePDF(id);state.candidates=state.candidates.filter(c=>c.id!==id);save();render();toast('Profile removed')}catch{toast('Could not remove the attached PDF. Try again.');x.disabled=false}})}
 function capture(c={}){document.querySelector('#capture').innerHTML='<form id="cf" class="panel" style="margin-bottom:16px"><h2>'+(c.id?'Edit profile':'Capture professional profile')+'</h2><div class="grid"><div><label for="cn">Name</label><input required id="cn" value="'+E(c.name)+'"></div><div><label for="cr">Professional title</label><input id="cr" value="'+E(c.role)+'"></div><div><label for="cl">Location</label><input id="cl" value="'+E(c.location)+'"></div><div><label for="cu">Public profile / authorized source URL</label><input required id="cu" type="url" value="'+E(c.url)+'"></div></div><div class="field"><label for="ce">Evidence / professional notes</label><textarea id="ce" placeholder="Record permitted professional evidence, including group companies / subsidiaries handled, if confirmed.">'+E(c.note)+'</textarea></div><div class="row"><button class="primary">Save profile</button><button type="button" id="cancel">Cancel</button></div></form>';document.querySelector('#cancel').onclick=()=>document.querySelector('#capture').innerHTML='';document.querySelector('#cn').focus();document.querySelector('#cf').onsubmit=e=>{e.preventDefault();let get=id=>document.querySelector('#'+id).value.trim(),url=safeURL(get('cu'));if(!url){toast('Enter a valid HTTP(S) source link');return}if(pool().some(x=>x.id!==c.id&&norm(x.url)===norm(url))){toast('This profile already exists in this vacancy');return}let info={name:get('cn'),role:get('cr'),location:get('cl'),url,note:get('ce')};if(c.id)Object.assign(c,info);else state.candidates.push({...info,id:uid(),vacancy:v().id,status:'Captured',origin:'Manual capture',added:new Date().toISOString()});save();toast('Profile saved');render()}}
 function csv(s){let t=String(s??'');if(/^[\s]*[=+\-@]/.test(t))t="'"+t;return '"'+t.replaceAll('"','""')+'"'}
