@@ -93,6 +93,70 @@ const leads=[
     "evidenceType": "Group background — scope to confirm",
     "reviewed": "2026-12-29",
     "note": "Public profile lists Al Basel Group of Companies and more than five years of government-relations experience. Professional posts discuss resolving government-transaction issues. Confirm current employer, subsidiaries handled and personal corporate licensing responsibility."
+  },
+  {
+    "name": "Jaouad Badis",
+    "role": "Government Relations / PRO professional · Al Ghurair Group",
+    "location": "UAE",
+    "url": "https://ae.linkedin.com/in/jaouad-badis/ar",
+    "evidenceType": "Reports multi-entity experience",
+    "note": "Public profile activity reports over 15 years in UAE government relations, experience with Al Ghurair, Al-Futtaim and Al Rostamani, and supporting the establishment of 16 companies and branches. Confirm ongoing responsibility for entity licences and government transactions.",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "name": "Hussain Ahmad",
+    "role": "Senior Corporate Services & Government Relations professional · Al Naboodah Group",
+    "location": "Dubai, UAE",
+    "url": "https://ae.linkedin.com/in/hussain-ahmad-3629a725",
+    "evidenceType": "Reports multi-entity experience",
+    "note": "Profile projects describe centralising licence renewals and government services for group entities, setting up new commercial premises and establishing group-wide regulatory documentation controls. Confirm hands-on remit and role-level alignment.",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "name": "Ali Hasan",
+    "role": "Corporate Services & Government Relations professional",
+    "location": "Dubai, UAE",
+    "url": "https://ae.linkedin.com/in/ali-hasan-074064249/ar",
+    "evidenceType": "Reports multi-entity experience",
+    "note": "Profile describes responsibility for renewal, amendment and compliance of ten active Dubai commercial licences across several industries, along with regulatory licensing and multi-company renewal tracking. Confirm group structure and ongoing transaction ownership.",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "name": "Farukh Nisar Khan",
+    "role": "Government Relations professional · Kitopi",
+    "location": "Dubai, UAE",
+    "url": "https://ae.linkedin.com/in/farukh-nisar-khan-53954747",
+    "evidenceType": "Third-party reported multi-entity experience",
+    "note": "Profile reports 10+ years in government relations. A separate public professional post attributes multi-jurisdiction trade licensing, free-zone operations and Dubai/Abu Dhabi entity compliance to him. Confirm this account directly.",
+    "evidenceUrl": "https://ae.linkedin.com/in/shihabudeen-mecherykuzhiyil-b8291b204",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "name": "Jaber Albour",
+    "role": "PRO / Government Relations & Compliance professional",
+    "location": "Abu Dhabi, UAE",
+    "url": "https://ae.linkedin.com/in/jaber-aldhahouri-4b5877245/en",
+    "evidenceType": "Multi-entity systems exposure — scope to confirm",
+    "note": "Profile describes designing an internal PRO management system covering company licences, government approvals and compliance for multiple UAE entities. The project establishes reported systems exposure, not proof of personal transaction ownership.",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "name": "Amro A.",
+    "role": "Government Relations Officer / PRO background · DAMAC Group",
+    "location": "Dubai, UAE",
+    "url": "https://ae.linkedin.com/in/amro-a-39400350",
+    "evidenceType": "Group background — scope to confirm",
+    "note": "Profile lists DAMAC Group and describes government applications, trade licence renewal, visa and vehicle registration processes. Number of entities and direct corporate licensing remit remain unverified.",
+    "reviewed": "2026-12-29"
+  },
+  {
+    "name": "Baseer Ahamed",
+    "role": "Government liaison / administration professional",
+    "location": "Dubai, UAE",
+    "url": "https://ae.linkedin.com/in/baseer-ahamed-6982761b",
+    "evidenceType": "Group background — scope to confirm",
+    "note": "Profile reports government liaison experience at Sheik Mohammed Bin Maktoum Group of Companies, including supervisory duties, immigration and application compliance. Corporate licensing and responsibility across individual group entities need confirmation.",
+    "reviewed": "2026-12-29"
   }
 ];
 const fresh=()=>({candidates:[]});
